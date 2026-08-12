@@ -1,0 +1,23 @@
+:root{--ground:#F1F0EE;--sheet:#fff;--line:#E2DFDB;--ink:#23211F;--ink-2:#605B56;--ink-3:#948D86;--accent:#9E5233}
+@media(prefers-color-scheme:dark){:root{--ground:#1A1817;--sheet:#23211F;--line:#38342F;--ink:#EDEAE6;--ink-2:#B0A9A2;--ink-3:#7D766F;--accent:#D08355}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--ink);
+  font-family:"Avenir Next",Avenir,"Hiragino Maru Gothic ProN","Hiragino Sans",sans-serif;
+  font-size:16px;line-height:1.95}
+main{max-width:44rem;margin:0 auto;padding:3.5rem 1.5rem 6rem}
+.brand{display:flex;align-items:center;gap:.7rem;margin-bottom:2.5rem;color:var(--accent);font-size:.9rem}
+.brand i{display:block;width:38px;height:13px;border-radius:7px;background:var(--accent)}
+h1{font-size:1.8rem;line-height:1.5;margin:0 0 .4rem;font-weight:600}
+.updated{color:var(--ink-3);font-size:.88rem;margin:0 0 2.5rem}
+h2{font-size:1.12rem;margin:2.6rem 0 .6rem;padding-top:1.6rem;border-top:1px solid var(--line);font-weight:600}
+p,li{color:var(--ink-2)}
+strong{color:var(--ink)}
+ul{padding-left:1.2rem}li{margin-bottom:.35rem}
+.lead{background:var(--sheet);border:1px solid var(--line);border-left:3px solid var(--accent);
+  border-radius:0 8px 8px 0;padding:1.1rem 1.3rem;margin-bottom:2rem}
+.lead p{margin:0}
+table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.95rem}
+th,td{border:1px solid var(--line);padding:.55rem .7rem;text-align:left;vertical-align:top}
+th{background:var(--sheet);color:var(--ink);font-weight:600}td{color:var(--ink-2)}
+a{color:var(--accent)}
+footer{margin-top:3.5rem;padding-top:1.3rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--ink-3)}
